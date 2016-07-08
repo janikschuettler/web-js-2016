@@ -1,0 +1,1064 @@
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+html, body, .jsui {
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  color: #211112; }
+
+a {
+  cursor: pointer;
+  color: #1155cc; }
+
+*:focus {
+  outline: none !important; }
+
+*:disabled {
+  cursor: inherit !important; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: normal; }
+
+.js.error {
+  color: #cd101d; }
+.js.loading {
+  background: url("data:image/gif;base64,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") no-repeat;
+  background-size: 25px;
+  background-position: 50%; }
+
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+input.js,
+textarea.js,
+select.js {
+  width: 100%;
+  height: 40px;
+  padding: 10px;
+  border: none;
+  background-color: white;
+  border-radius: 0px;
+  border-bottom: solid 1px rgba(0, 0, 0, 0.1);
+  line-height: 20px;
+  color: #211112;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  -ms-appearance: none;
+  -o-appearance: none;
+  appearance: none;
+  -webkit-transition: border 300ms, background-color 300ms, color 300ms;
+  -moz-transition: border 300ms, background-color 300ms, color 300ms;
+  -ms-transition: border 300ms, background-color 300ms, color 300ms;
+  -o-transition: border 300ms, background-color 300ms, color 300ms;
+  transition: border 300ms, background-color 300ms, color 300ms; }
+  input.js:focus,
+  textarea.js:focus,
+  select.js:focus {
+    outline: none;
+    border-color: rgba(17, 85, 204, 0.1); }
+  input.js:-webkit-autofill,
+  textarea.js:-webkit-autofill,
+  select.js:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px white inset !important; }
+  input.js.error,
+  textarea.js.error,
+  select.js.error {
+    color: #cd101d; }
+    input.js.error::-webkit-input-placeholder,
+    textarea.js.error::-webkit-input-placeholder,
+    select.js.error::-webkit-input-placeholder {
+      color: rgba(156, 33, 41, 0.6); }
+    input.js.error:-moz-placeholder,
+    textarea.js.error:-moz-placeholder,
+    select.js.error:-moz-placeholder {
+      color: rgba(156, 33, 41, 0.6); }
+    input.js.error::-moz-placeholder,
+    textarea.js.error::-moz-placeholder,
+    select.js.error::-moz-placeholder {
+      color: rgba(156, 33, 41, 0.6); }
+    input.js.error:-ms-input-placeholder,
+    textarea.js.error:-ms-input-placeholder,
+    select.js.error:-ms-input-placeholder {
+      color: rgba(156, 33, 41, 0.6); }
+  input.js.loading,
+  textarea.js.loading,
+  select.js.loading {
+    background-position: 99% 8px;
+    background-size: 23px;
+    padding-right: 45px; }
+
+button.js,
+input[type="button"].js {
+  color: #211112;
+  border: solid 1px #c8c8c8;
+  background-color: white; }
+  button.js:hover,
+  input[type="button"].js:hover {
+    background-color: #fafafa; }
+  button.js:active,
+  input[type="button"].js:active {
+    color: rgba(33, 17, 18, 0.6);
+    background-color: whitesmoke;
+    box-shadow: none; }
+  button.js.borderless,
+  input[type="button"].js.borderless {
+    border: none; }
+    button.js.borderless:hover,
+    input[type="button"].js.borderless:hover {
+      background-color: white;
+      text-shadow: 1px 1px 3px rgba(200, 200, 200, 0.3); }
+    button.js.borderless:active,
+    input[type="button"].js.borderless:active {
+      color: rgba(33, 17, 18, 0.6);
+      background-color: white; }
+  button.js.primary,
+  input[type="button"].js.primary {
+    border-color: #1155cc;
+    color: #1155cc; }
+  button.js.danger,
+  input[type="button"].js.danger {
+    border-color: #cd101d;
+    color: #cd101d; }
+  button.js.loading,
+  input[type="button"].js.loading {
+    background-position: 89% 7px;
+    background-size: 18px;
+    padding-right: 35px; }
+
+.help-button {
+  width: 20px;
+  height: 20px;
+  font-size: 13px;
+  line-height: 19px;
+  transform: translate(0%, 41%); }
+
+.help-button:before {
+  content: "?"; }
+
+.btn-circle {
+  border-radius: 100px;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  line-height: 23px;
+  text-align: center;
+  font-size: 20px;
+  color: #646464;
+  border-color: #646464; }
+
+.btn-circle-small {
+  width: 20px;
+  height: 20px;
+  font-size: 16px;
+  line-height: 19px; }
+
+/* 
+button.loadable.loading > .glyphicon,
+.glyphicon.spinning {
+    display: inline-block;
+    animation: spin 1s infinite linear;
+    -webkit-animation: spin2 1s infinite linear;
+}
+
+@keyframes spin {
+    from { transform: scale(1) rotate(0deg); }
+    to { transform: scale(1) rotate(360deg); }
+}
+
+@-webkit-keyframes spin2 {
+    from { -webkit-transform: rotate(0deg); }
+    to { -webkit-transform: rotate(360deg); }
+} */
+/*
+ * Copyright (c) 2016 Janik S
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+ * THE SOFTWARE. 
+ */
+.padding-0 {
+  padding: 0px; }
+
+.padding-5 {
+  padding: 5px; }
+
+.padding-10 {
+  padding: 10px; }
+
+.padding-15 {
+  padding: 15px; }
+
+.padding-20 {
+  padding: 20px; }
+
+.padding-25 {
+  padding: 25px; }
+
+.padding-30 {
+  padding: 30px; }
+
+.padding-35 {
+  padding: 35px; }
+
+.padding-40 {
+  padding: 40px; }
+
+.padding-45 {
+  padding: 45px; }
+
+.padding-50 {
+  padding: 50px; }
+
+.padding-55 {
+  padding: 55px; }
+
+.padding-60 {
+  padding: 60px; }
+
+.padding-65 {
+  padding: 65px; }
+
+.padding-70 {
+  padding: 70px; }
+
+.padding-75 {
+  padding: 75px; }
+
+.padding-80 {
+  padding: 80px; }
+
+.padding-85 {
+  padding: 85px; }
+
+.padding-90 {
+  padding: 90px; }
+
+.padding-95 {
+  padding: 95px; }
+
+.padding-100 {
+  padding: 100px; }
+
+.padding-top-0 {
+  padding-top: 0px; }
+
+.padding-top-5 {
+  padding-top: 5px; }
+
+.padding-top-10 {
+  padding-top: 10px; }
+
+.padding-top-15 {
+  padding-top: 15px; }
+
+.padding-top-20 {
+  padding-top: 20px; }
+
+.padding-top-25 {
+  padding-top: 25px; }
+
+.padding-top-30 {
+  padding-top: 30px; }
+
+.padding-top-35 {
+  padding-top: 35px; }
+
+.padding-top-40 {
+  padding-top: 40px; }
+
+.padding-top-45 {
+  padding-top: 45px; }
+
+.padding-top-50 {
+  padding-top: 50px; }
+
+.padding-top-55 {
+  padding-top: 55px; }
+
+.padding-top-60 {
+  padding-top: 60px; }
+
+.padding-top-65 {
+  padding-top: 65px; }
+
+.padding-top-70 {
+  padding-top: 70px; }
+
+.padding-top-75 {
+  padding-top: 75px; }
+
+.padding-top-80 {
+  padding-top: 80px; }
+
+.padding-top-85 {
+  padding-top: 85px; }
+
+.padding-top-90 {
+  padding-top: 90px; }
+
+.padding-top-95 {
+  padding-top: 95px; }
+
+.padding-top-100 {
+  padding-top: 100px; }
+
+.padding-right-0 {
+  padding-right: 0px; }
+
+.padding-right-5 {
+  padding-right: 5px; }
+
+.padding-right-10 {
+  padding-right: 10px; }
+
+.padding-right-15 {
+  padding-right: 15px; }
+
+.padding-right-20 {
+  padding-right: 20px; }
+
+.padding-right-25 {
+  padding-right: 25px; }
+
+.padding-right-30 {
+  padding-right: 30px; }
+
+.padding-right-35 {
+  padding-right: 35px; }
+
+.padding-right-40 {
+  padding-right: 40px; }
+
+.padding-right-45 {
+  padding-right: 45px; }
+
+.padding-right-50 {
+  padding-right: 50px; }
+
+.padding-right-55 {
+  padding-right: 55px; }
+
+.padding-right-60 {
+  padding-right: 60px; }
+
+.padding-right-65 {
+  padding-right: 65px; }
+
+.padding-right-70 {
+  padding-right: 70px; }
+
+.padding-right-75 {
+  padding-right: 75px; }
+
+.padding-right-80 {
+  padding-right: 80px; }
+
+.padding-right-85 {
+  padding-right: 85px; }
+
+.padding-right-90 {
+  padding-right: 90px; }
+
+.padding-right-95 {
+  padding-right: 95px; }
+
+.padding-right-100 {
+  padding-right: 100px; }
+
+.padding-bottom-0 {
+  padding-bottom: 0px; }
+
+.padding-bottom-5 {
+  padding-bottom: 5px; }
+
+.padding-bottom-10 {
+  padding-bottom: 10px; }
+
+.padding-bottom-15 {
+  padding-bottom: 15px; }
+
+.padding-bottom-20 {
+  padding-bottom: 20px; }
+
+.padding-bottom-25 {
+  padding-bottom: 25px; }
+
+.padding-bottom-30 {
+  padding-bottom: 30px; }
+
+.padding-bottom-35 {
+  padding-bottom: 35px; }
+
+.padding-bottom-40 {
+  padding-bottom: 40px; }
+
+.padding-bottom-45 {
+  padding-bottom: 45px; }
+
+.padding-bottom-50 {
+  padding-bottom: 50px; }
+
+.padding-bottom-55 {
+  padding-bottom: 55px; }
+
+.padding-bottom-60 {
+  padding-bottom: 60px; }
+
+.padding-bottom-65 {
+  padding-bottom: 65px; }
+
+.padding-bottom-70 {
+  padding-bottom: 70px; }
+
+.padding-bottom-75 {
+  padding-bottom: 75px; }
+
+.padding-bottom-80 {
+  padding-bottom: 80px; }
+
+.padding-bottom-85 {
+  padding-bottom: 85px; }
+
+.padding-bottom-90 {
+  padding-bottom: 90px; }
+
+.padding-bottom-95 {
+  padding-bottom: 95px; }
+
+.padding-bottom-100 {
+  padding-bottom: 100px; }
+
+.padding-left-0 {
+  padding-left: 0px; }
+
+.padding-left-5 {
+  padding-left: 5px; }
+
+.padding-left-10 {
+  padding-left: 10px; }
+
+.padding-left-15 {
+  padding-left: 15px; }
+
+.padding-left-20 {
+  padding-left: 20px; }
+
+.padding-left-25 {
+  padding-left: 25px; }
+
+.padding-left-30 {
+  padding-left: 30px; }
+
+.padding-left-35 {
+  padding-left: 35px; }
+
+.padding-left-40 {
+  padding-left: 40px; }
+
+.padding-left-45 {
+  padding-left: 45px; }
+
+.padding-left-50 {
+  padding-left: 50px; }
+
+.padding-left-55 {
+  padding-left: 55px; }
+
+.padding-left-60 {
+  padding-left: 60px; }
+
+.padding-left-65 {
+  padding-left: 65px; }
+
+.padding-left-70 {
+  padding-left: 70px; }
+
+.padding-left-75 {
+  padding-left: 75px; }
+
+.padding-left-80 {
+  padding-left: 80px; }
+
+.padding-left-85 {
+  padding-left: 85px; }
+
+.padding-left-90 {
+  padding-left: 90px; }
+
+.padding-left-95 {
+  padding-left: 95px; }
+
+.padding-left-100 {
+  padding-left: 100px; }
+
+.margin-0 {
+  margin: 0px; }
+
+.margin-5 {
+  margin: 5px; }
+
+.margin-10 {
+  margin: 10px; }
+
+.margin-15 {
+  margin: 15px; }
+
+.margin-20 {
+  margin: 20px; }
+
+.margin-25 {
+  margin: 25px; }
+
+.margin-30 {
+  margin: 30px; }
+
+.margin-35 {
+  margin: 35px; }
+
+.margin-40 {
+  margin: 40px; }
+
+.margin-45 {
+  margin: 45px; }
+
+.margin-50 {
+  margin: 50px; }
+
+.margin-55 {
+  margin: 55px; }
+
+.margin-60 {
+  margin: 60px; }
+
+.margin-65 {
+  margin: 65px; }
+
+.margin-70 {
+  margin: 70px; }
+
+.margin-75 {
+  margin: 75px; }
+
+.margin-80 {
+  margin: 80px; }
+
+.margin-85 {
+  margin: 85px; }
+
+.margin-90 {
+  margin: 90px; }
+
+.margin-95 {
+  margin: 95px; }
+
+.margin-100 {
+  margin: 100px; }
+
+.margin-top-0 {
+  margin-top: 0px; }
+
+.margin-top-5 {
+  margin-top: 5px; }
+
+.margin-top-10 {
+  margin-top: 10px; }
+
+.margin-top-15 {
+  margin-top: 15px; }
+
+.margin-top-20 {
+  margin-top: 20px; }
+
+.margin-top-25 {
+  margin-top: 25px; }
+
+.margin-top-30 {
+  margin-top: 30px; }
+
+.margin-top-35 {
+  margin-top: 35px; }
+
+.margin-top-40 {
+  margin-top: 40px; }
+
+.margin-top-45 {
+  margin-top: 45px; }
+
+.margin-top-50 {
+  margin-top: 50px; }
+
+.margin-top-55 {
+  margin-top: 55px; }
+
+.margin-top-60 {
+  margin-top: 60px; }
+
+.margin-top-65 {
+  margin-top: 65px; }
+
+.margin-top-70 {
+  margin-top: 70px; }
+
+.margin-top-75 {
+  margin-top: 75px; }
+
+.margin-top-80 {
+  margin-top: 80px; }
+
+.margin-top-85 {
+  margin-top: 85px; }
+
+.margin-top-90 {
+  margin-top: 90px; }
+
+.margin-top-95 {
+  margin-top: 95px; }
+
+.margin-top-100 {
+  margin-top: 100px; }
+
+.margin-right-0 {
+  margin-right: 0px; }
+
+.margin-right-5 {
+  margin-right: 5px; }
+
+.margin-right-10 {
+  margin-right: 10px; }
+
+.margin-right-15 {
+  margin-right: 15px; }
+
+.margin-right-20 {
+  margin-right: 20px; }
+
+.margin-right-25 {
+  margin-right: 25px; }
+
+.margin-right-30 {
+  margin-right: 30px; }
+
+.margin-right-35 {
+  margin-right: 35px; }
+
+.margin-right-40 {
+  margin-right: 40px; }
+
+.margin-right-45 {
+  margin-right: 45px; }
+
+.margin-right-50 {
+  margin-right: 50px; }
+
+.margin-right-55 {
+  margin-right: 55px; }
+
+.margin-right-60 {
+  margin-right: 60px; }
+
+.margin-right-65 {
+  margin-right: 65px; }
+
+.margin-right-70 {
+  margin-right: 70px; }
+
+.margin-right-75 {
+  margin-right: 75px; }
+
+.margin-right-80 {
+  margin-right: 80px; }
+
+.margin-right-85 {
+  margin-right: 85px; }
+
+.margin-right-90 {
+  margin-right: 90px; }
+
+.margin-right-95 {
+  margin-right: 95px; }
+
+.margin-right-100 {
+  margin-right: 100px; }
+
+.margin-bottom-0 {
+  margin-bottom: 0px; }
+
+.margin-bottom-5 {
+  margin-bottom: 5px; }
+
+.margin-bottom-10 {
+  margin-bottom: 10px; }
+
+.margin-bottom-15 {
+  margin-bottom: 15px; }
+
+.margin-bottom-20 {
+  margin-bottom: 20px; }
+
+.margin-bottom-25 {
+  margin-bottom: 25px; }
+
+.margin-bottom-30 {
+  margin-bottom: 30px; }
+
+.margin-bottom-35 {
+  margin-bottom: 35px; }
+
+.margin-bottom-40 {
+  margin-bottom: 40px; }
+
+.margin-bottom-45 {
+  margin-bottom: 45px; }
+
+.margin-bottom-50 {
+  margin-bottom: 50px; }
+
+.margin-bottom-55 {
+  margin-bottom: 55px; }
+
+.margin-bottom-60 {
+  margin-bottom: 60px; }
+
+.margin-bottom-65 {
+  margin-bottom: 65px; }
+
+.margin-bottom-70 {
+  margin-bottom: 70px; }
+
+.margin-bottom-75 {
+  margin-bottom: 75px; }
+
+.margin-bottom-80 {
+  margin-bottom: 80px; }
+
+.margin-bottom-85 {
+  margin-bottom: 85px; }
+
+.margin-bottom-90 {
+  margin-bottom: 90px; }
+
+.margin-bottom-95 {
+  margin-bottom: 95px; }
+
+.margin-bottom-100 {
+  margin-bottom: 100px; }
+
+.margin-left-0 {
+  margin-left: 0px; }
+
+.margin-left-5 {
+  margin-left: 5px; }
+
+.margin-left-10 {
+  margin-left: 10px; }
+
+.margin-left-15 {
+  margin-left: 15px; }
+
+.margin-left-20 {
+  margin-left: 20px; }
+
+.margin-left-25 {
+  margin-left: 25px; }
+
+.margin-left-30 {
+  margin-left: 30px; }
+
+.margin-left-35 {
+  margin-left: 35px; }
+
+.margin-left-40 {
+  margin-left: 40px; }
+
+.margin-left-45 {
+  margin-left: 45px; }
+
+.margin-left-50 {
+  margin-left: 50px; }
+
+.margin-left-55 {
+  margin-left: 55px; }
+
+.margin-left-60 {
+  margin-left: 60px; }
+
+.margin-left-65 {
+  margin-left: 65px; }
+
+.margin-left-70 {
+  margin-left: 70px; }
+
+.margin-left-75 {
+  margin-left: 75px; }
+
+.margin-left-80 {
+  margin-left: 80px; }
+
+.margin-left-85 {
+  margin-left: 85px; }
+
+.margin-left-90 {
+  margin-left: 90px; }
+
+.margin-left-95 {
+  margin-left: 95px; }
+
+.margin-left-100 {
+  margin-left: 100px; }
+
+.width-0 {
+  width: 0px; }
+
+.width-5 {
+  width: 5px; }
+
+.width-10 {
+  width: 10px; }
+
+.width-15 {
+  width: 15px; }
+
+.width-20 {
+  width: 20px; }
+
+.width-25 {
+  width: 25px; }
+
+.width-30 {
+  width: 30px; }
+
+.width-35 {
+  width: 35px; }
+
+.width-40 {
+  width: 40px; }
+
+.width-45 {
+  width: 45px; }
+
+.width-50 {
+  width: 50px; }
+
+.width-55 {
+  width: 55px; }
+
+.width-60 {
+  width: 60px; }
+
+.width-65 {
+  width: 65px; }
+
+.width-70 {
+  width: 70px; }
+
+.width-75 {
+  width: 75px; }
+
+.width-80 {
+  width: 80px; }
+
+.width-85 {
+  width: 85px; }
+
+.width-90 {
+  width: 90px; }
+
+.width-95 {
+  width: 95px; }
+
+.width-100 {
+  width: 100px; }
+
+.height-0 {
+  height: 0px; }
+
+.height-5 {
+  height: 5px; }
+
+.height-10 {
+  height: 10px; }
+
+.height-15 {
+  height: 15px; }
+
+.height-20 {
+  height: 20px; }
+
+.height-25 {
+  height: 25px; }
+
+.height-30 {
+  height: 30px; }
+
+.height-35 {
+  height: 35px; }
+
+.height-40 {
+  height: 40px; }
+
+.height-45 {
+  height: 45px; }
+
+.height-50 {
+  height: 50px; }
+
+.height-55 {
+  height: 55px; }
+
+.height-60 {
+  height: 60px; }
+
+.height-65 {
+  height: 65px; }
+
+.height-70 {
+  height: 70px; }
+
+.height-75 {
+  height: 75px; }
+
+.height-80 {
+  height: 80px; }
+
+.height-85 {
+  height: 85px; }
+
+.height-90 {
+  height: 90px; }
+
+.height-95 {
+  height: 95px; }
+
+.height-100 {
+  height: 100px; }
+
+.dimensions-full {
+  width: 100%;
+  height: 100%; }
+
+.width-full {
+  width: 100%; }
+
+.width-auto {
+  width: auto; }
+
+.height-full {
+  height: 100%; }
+
+.height-auto {
+  height: auto; }

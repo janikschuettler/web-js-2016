@@ -1,0 +1,1162 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"super",
+				"superClass〔variable〕"
+			],
+			[
+				"proto",
+				"prototype"
+			],
+			[
+				"child",
+				"childClass〔class〕"
+			],
+			[
+				"viewD",
+				"viewDidLoad"
+			],
+			[
+				"superC",
+				"superClassObject"
+			],
+			[
+				"arg",
+				"arguments"
+			],
+			[
+				"argument",
+				"dialogArguments	Window"
+			],
+			[
+				"functio",
+				"function without name"
+			],
+			[
+				"con",
+				"constructor"
+			],
+			[
+				"pro",
+				"prototype"
+			],
+			[
+				"sup",
+				"superClass〔argument〕"
+			],
+			[
+				"refre",
+				"refreshIn〔variable〕"
+			],
+			[
+				"logou",
+				"$logout_url〔variable〕"
+			],
+			[
+				"_S",
+				"$_SERVER〔variable〕"
+			],
+			[
+				"str_re",
+				"str_replace〔function〕"
+			],
+			[
+				"use",
+				"$username〔variable〕"
+			],
+			[
+				"retrie",
+				"retrieve_user_token〔function〕"
+			],
+			[
+				"_sy",
+				"_systemToken"
+			],
+			[
+				"system",
+				"systemToken〔variable〕"
+			],
+			[
+				"session_de",
+				"session_destroy〔function〕"
+			],
+			[
+				"token",
+				"token_session_handler〔function〕"
+			],
+			[
+				"user",
+				"$user_token〔variable〕"
+			],
+			[
+				"unser",
+				"unset〔keyword〕"
+			],
+			[
+				"downlo",
+				"downloadBundle〔function〕"
+			],
+			[
+				"content",
+				"contentType"
+			],
+			[
+				"logout",
+				"logout_url"
+			],
+			[
+				"envir",
+				"environmentData"
+			],
+			[
+				"file",
+				"$file_name〔variable〕"
+			],
+			[
+				"json",
+				"json_decode〔function〕"
+			],
+			[
+				"load",
+				"load_config"
+			],
+			[
+				"o",
+				"$object〔variable〕"
+			],
+			[
+				"load_cn",
+				"load_configs"
+			],
+			[
+				"red",
+				"$redirect_url〔variable〕"
+			],
+			[
+				"prett",
+				"pretty_json〔function〕"
+			],
+			[
+				"verb",
+				"$verbose_array〔variable〕"
+			],
+			[
+				"print",
+				"print_session_info〔function〕"
+			],
+			[
+				"json_",
+				"json_decode〔function〕"
+			],
+			[
+				"prin",
+				"print_session_info〔function〕"
+			],
+			[
+				"_SE",
+				"$_SESSION〔variable〕"
+			],
+			[
+				"is",
+				"$is_active〔variable〕"
+			],
+			[
+				"G",
+				"$GET_modifiers〔variable〕"
+			],
+			[
+				"arra",
+				"array2"
+			],
+			[
+				"GE",
+				"GET_modifiers"
+			],
+			[
+				"exp",
+				"explode〔function〕"
+			],
+			[
+				"supp",
+				"$supported_array〔variable〕"
+			],
+			[
+				"defin",
+				"defined〔function〕"
+			],
+			[
+				"v",
+				"$value〔variable〕"
+			],
+			[
+				"defi",
+				"define_config〔function〕"
+			],
+			[
+				"is_a",
+				"is_array〔function〕"
+			],
+			[
+				"sel",
+				"$self_url〔variable〕"
+			],
+			[
+				"var",
+				"var_dump〔function〕"
+			],
+			[
+				"DEVIC",
+				"DEVICE_IP〔variable〕"
+			],
+			[
+				"lo",
+				"location	Document"
+			],
+			[
+				"func",
+				"function without name"
+			],
+			[
+				"stat",
+				"status〔variable〕"
+			],
+			[
+				"event",
+				"eventCheck"
+			],
+			[
+				"devi",
+				"deviceHandler〔variable〕"
+			],
+			[
+				"stop",
+				"stopAlarm"
+			],
+			[
+				"device",
+				"deviceHandler"
+			],
+			[
+				"ona",
+				"onalarm"
+			],
+			[
+				"fn",
+				"function"
+			],
+			[
+				"devic",
+				"deviceClass〔variable〕"
+			],
+			[
+				"DEVI",
+				"DEVICE_UID"
+			],
+			[
+				"double",
+				"doubleClick〔variable〕"
+			],
+			[
+				"requ",
+				"requestFullScreen〔function〕"
+			],
+			[
+				"fun",
+				"function〔keyword〕"
+			],
+			[
+				"mouse",
+				"mouseIsDown〔variable〕"
+			],
+			[
+				"even",
+				"eventHandler"
+			],
+			[
+				"Mous",
+				"MouseIntervalHandler"
+			],
+			[
+				"time",
+				"timeStamps〔variable〕"
+			],
+			[
+				"cach",
+				"cacheLastRequests"
+			],
+			[
+				"function",
+				"functionParameters〔variable〕"
+			],
+			[
+				"mo",
+				"mozaiq_cpe"
+			],
+			[
+				"succ",
+				"success"
+			],
+			[
+				"class",
+				"class='social_login"
+			],
+			[
+				"succe",
+				"successful"
+			],
+			[
+				"redire",
+				"redirectToWelcomePage"
+			],
+			[
+				"premise",
+				"premiseExists〔variable〕"
+			],
+			[
+				"premis",
+				"premiseId〔variable〕"
+			],
+			[
+				"premi",
+				"premiseId〔variable〕"
+			],
+			[
+				"moq",
+				"moq_auth_url〔variable〕"
+			],
+			[
+				"call",
+				"callback〔argument〕"
+			],
+			[
+				"redir",
+				"redirectToWelcomePage"
+			],
+			[
+				"_en",
+				"_enable_sessions〔argument〕"
+			],
+			[
+				"ex",
+				"extraCallback"
+			],
+			[
+				"strin",
+				"strings〔variable〕"
+			],
+			[
+				"fade",
+				"fadeOut〔function〕"
+			],
+			[
+				"fail",
+				"fails"
+			],
+			[
+				"invi",
+				"invites"
+			],
+			[
+				"parse",
+				"parseInt〔function〕"
+			],
+			[
+				"welcom",
+				"welcome_submitted"
+			],
+			[
+				"welc",
+				"welcome_submitted"
+			],
+			[
+				"mai",
+				"mails"
+			],
+			[
+				"le",
+				"length"
+			],
+			[
+				"pars",
+				"parseInt〔function〕"
+			],
+			[
+				"slide",
+				"slideIndex〔variable〕"
+			],
+			[
+				"init",
+				"init_callback"
+			],
+			[
+				"slid",
+				"slideIndex〔variable〕"
+			],
+			[
+				"retrieve",
+				"retrieveUserToken"
+			],
+			[
+				"add",
+				"addClass"
+			],
+			[
+				"set",
+				"setTimeout〔function〕"
+			],
+			[
+				"moqFad",
+				"moqFadeOut"
+			],
+			[
+				"inter",
+				"interval"
+			],
+			[
+				"clear",
+				"clearInterval〔function〕"
+			],
+			[
+				"appen",
+				"appendTo〔function〕"
+			],
+			[
+				"per",
+				"performFadeOut"
+			],
+			[
+				"start",
+				"start_mozaiq_clean"
+			],
+			[
+				"to",
+				"toUpperCase〔function〕"
+			],
+			[
+				"ch",
+				"chachedToken"
+			],
+			[
+				"cha",
+				"chached〔variable〕"
+			],
+			[
+				"userDis",
+				"userDissociateWithPremise"
+			],
+			[
+				"mozaiq",
+				"mozaiq_cpe"
+			],
+			[
+				"execu",
+				"executable"
+			],
+			[
+				"autost",
+				"autostart_state"
+			],
+			[
+				"autostart",
+				"autostart_disable"
+			],
+			[
+				"autostar",
+				"autostart_enable"
+			],
+			[
+				"autos",
+				"autostart_enable"
+			],
+			[
+				"create",
+				"create_autostart_file"
+			],
+			[
+				"scr",
+				"script_name"
+			],
+			[
+				"help",
+				"help_message"
+			],
+			[
+				"mozai",
+				"mozaiq_cpe"
+			],
+			[
+				"scri",
+				"script_name"
+			],
+			[
+				"moza",
+				"mozaiq_cpe"
+			],
+			[
+				"env",
+				"environment"
+			],
+			[
+				"store",
+				"storedEnvironment〔variable〕"
+			],
+			[
+				"ena",
+				"enable_sessions"
+			],
+			[
+				"status",
+				"statusMessage"
+			],
+			[
+				"_pro",
+				"_provider"
+			]
+		]
+	},
+	"buffers":
+	[
+		{
+			"file": "/Users/Admin/Dev/Frameworks/js/core/src/class.js",
+			"settings":
+			{
+				"buffer_size": 1970,
+				"line_ending": "Unix"
+			}
+		}
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 247.0,
+		"last_filter": "insta",
+		"selected_items":
+		[
+			[
+				"insta",
+				"Package Control: Install Package"
+			],
+			[
+				"remove",
+				"Package Control: Remove Package"
+			],
+			[
+				"pack",
+				"Package Control: Install Package"
+			],
+			[
+				"ftp",
+				"SFTP: Setup Server…"
+			],
+			[
+				"packa",
+				"Package Control: Install Package"
+			],
+			[
+				"pref",
+				"Autoprefix CSS"
+			],
+			[
+				"s",
+				"SFTP: Browse Server…"
+			],
+			[
+				"jsv",
+				"JsValidate"
+			],
+			[
+				"inst",
+				"Package Control: Install Package"
+			],
+			[
+				"sftp",
+				"SFTP: Browse Server…"
+			]
+		],
+		"width": 593.0
+	},
+	"console":
+	{
+		"height": 125.0,
+		"history":
+		[
+			"import urllib.request,os,hashlib; h = 'eb2297e1a458f27d836c04bb0cbaf282' + 'd0e7a3098092775ccb37ca9d6b2e4b7d'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://packagecontrol.io/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)"
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"expanded_folders":
+	[
+		"/Users/Admin/Dev/Frameworks/js",
+		"/Users/Admin/Dev/Frameworks/js/app",
+		"/Users/Admin/Dev/Frameworks/js/app/src",
+		"/Users/Admin/Dev/Frameworks/js/core",
+		"/Users/Admin/Dev/Frameworks/js/core/src"
+	],
+	"file_history":
+	[
+		"/Users/Admin/Dev/Frameworks/js/core/src/utility.js",
+		"/Users/Admin/Dev/Frameworks/js/core/src/class.js",
+		"/Users/Admin/Dev/Frameworks/js/app/app.js",
+		"/Library/WebServer/www/partnerUI/__/frameworks/js/core/src/class.js",
+		"/Users/Admin/Dev/Frameworks/js/core/core.js",
+		"/Users/Admin/Dev/Frameworks/js/app/src/JSViewController.js",
+		"/Users/Admin/Dev/Frameworks/js/app/src/app.js",
+		"/Library/WebServer/www/partnerUI/__/frameworks/js/core/src/main.js",
+		"/Library/WebServer/www/partnerUI/__/frameworks/js/app/js/main.js",
+		"/Library/WebServer/www/partnerUI/__/frameworks/js/js/class.js",
+		"/Library/WebServer/www/partnerUI/__/frameworks/js/js/utility.js",
+		"/Library/WebServer/www/partnerUI/__/src/js/test.js",
+		"/Users/Admin/Dev/OSX/test/test/AppDelegate.swift",
+		"/Users/Admin/Dev/OSX/test/test/ViewController.swift",
+		"/Users/Admin/Library/LaunchAgents/com.nchsoftware.inventoriade.agent.plist",
+		"/Library/WebServer/www/url/index.html",
+		"/Library/WebServer/www/url/.htaccess",
+		"/Library/WebServer/www/adminUI/__/js/backend.js",
+		"/Library/WebServer/www/adminUI/__/php/html/app.php",
+		"/Library/WebServer/www/adminUI/CHANGELOG",
+		"/Library/WebServer/www/adminUI/__/js/session.js",
+		"/Library/WebServer/www/adminUI/__/php/login.php",
+		"/Library/WebServer/www/adminUI/logout/index.php",
+		"/Library/WebServer/www/adminUI/login/index.php",
+		"/Library/WebServer/www/adminUI/__/php/html/login.php",
+		"/Library/WebServer/www/adminUI/__/php/refresh.php",
+		"/Library/WebServer/www/adminUI/__/php/functions.php",
+		"/Library/WebServer/www/adminUI/__/php/logout.php",
+		"/Library/WebServer/www/adminUI/__/js/utility.js",
+		"/Library/WebServer/www/adminUI/__/js/login.js",
+		"/Library/WebServer/www/adminUI/__/js/table.js",
+		"/Library/WebServer/www/adminUI/__/js/main.js",
+		"/Library/WebServer/www/adminUI/__/php/activity.php",
+		"/Library/WebServer/www/adminUI/__/css/main.css",
+		"/Library/WebServer/www/adminUI/__/js/ui.js",
+		"/Library/WebServer/www/adminUI/__/php/html/login-external.php",
+		"/Library/WebServer/www/adminUI/__/php/utility.php",
+		"/Library/WebServer/www/adminUI/__/php/html/login_new.php",
+		"/Library/WebServer/www/adminUI/__/php/requests.php",
+		"/Library/WebServer/www/adminUI/index.php",
+		"/Library/WebServer/www/adminUI/__/php/config.php",
+		"/Library/WebServer/www/adminUI/version.json",
+		"/Library/WebServer/www/adminUI/__/js/backend_old.js",
+		"/Library/WebServer/www/adminUI/session2.php",
+		"/Library/WebServer/www/adminUI/functions.php",
+		"/Library/WebServer/www/adminUI/refresh.php",
+		"/Library/WebServer/www/adminUI/__/js/views.js",
+		"/Library/WebServer/www/adminUI/__/js/locale/en.json",
+		"/Library/WebServer/www/adminUI/__/php/redirect.php",
+		"/Library/WebServer/www/adminUI/__/config/config.local.json",
+		"/Library/WebServer/www/adminUI/__/config/config.env.old.json",
+		"/Library/WebServer/www/adminUI/_version/adminUI (1.1.3)/__/php/redirect.php",
+		"/Library/WebServer/www/adminUI/__/config/config.json",
+		"/Library/WebServer/www/adminUI/auth.php",
+		"/Library/WebServer/www/adminUI/sbx/env.php",
+		"/Library/WebServer/www/adminUI/_version/adminUI (0.1.1)/CHANGELOG",
+		"/Library/WebServer/www/adminUI/_version/adminUI (0.1.0)/CHANGELOG",
+		"/Library/WebServer/www/adminUI/_version/adminUI (0.0.2)/CHANGELOG",
+		"/Library/WebServer/www/adminUI/env.php",
+		"/Library/WebServer/www/adminUI/qa/logout/index.php",
+		"/Library/WebServer/www/adminUI/qa/env.php",
+		"/Library/WebServer/www/adminUI/dev/env.php",
+		"/Library/WebServer/www/adminUI/qa/index.php",
+		"/Library/WebServer/www/adminUI/dev/index.php",
+		"/Library/WebServer/www/adminUI/__/config/config.deprecated.json",
+		"/Library/WebServer/www/adminUI/__/css/skins/hipster-mode.css",
+		"/Library/WebServer/www/adminUI/__/js/tables.js",
+		"/Library/WebServer/www/adminUI/__/php/main.php",
+		"/Library/WebServer/www/adminUI/__/config/index.php",
+		"/Library/WebServer/www/adminUI/__/logs/log",
+		"/Library/WebServer/www/adminUI/__/php/session.php",
+		"/Library/WebServer/www/adminUI/__/config/example2.json",
+		"/Library/WebServer/www/adminUI/__/config/example.json",
+		"/Library/WebServer/www/adminUI/__/php/log.php",
+		"/Library/WebServer/www/adminUI/__/config/config.debug.json",
+		"/Library/WebServer/www/adminUI/__/js/min/main-min.js",
+		"/Library/WebServer/www/adminUI/__/css/loader.css",
+		"/Users/Admin/Desktop/[My Assigned] Under Review (Bosch SI).html",
+		"/Users/Admin/Documents/Documents/banned words.txt",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/mozaiq.js",
+		"/Library/WebServer/www/adminUI/doc/Documentation.md",
+		"/Library/WebServer/www/adminUI/__/js/history.js",
+		"/Library/WebServer/www/adminUI/__/php/html/config.php",
+		"/Library/WebServer/www/adminUI/__/php/get_config.php",
+		"/Library/WebServer/www/adminUI/__/php/data.php",
+		"/Library/WebServer/www/adminUI/INFO",
+		"/Library/WebServer/www/mozaiq/messe/__/js/main.js",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/User/SublimeHaskell.sublime-settings",
+		"/Library/WebServer/www/mozaiq/None",
+		"/Library/WebServer/www/mozaiq/<Unsaved>",
+		"/Library/WebServer/www/mozaiq/messe/__/css/main.css",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/HomeDevice.js",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/HomeDeviceManager.js",
+		"/Library/WebServer/www/mozaiq/messe/index.html",
+		"/Library/WebServer/www/mozaiq/sdk/js/index3.js",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/User/Emmet.sublime-settings",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/DocBlockr/Base File.sublime-settings",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/DocBlockr/README.md",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/SublimeHaskell/Settings/SublimeHaskell.sublime-settings",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/SublimeCodeIntel/Default (OSX).sublime-keymap",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/Emmet/Emmet.sublime-settings",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/User/Distraction Free.sublime-settings",
+		"/Library/WebServer/www/admin-ui/__/js/utility.js",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/HomeZoneManager.js",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/HomeZone.js",
+		"/Library/WebServer/www/mozaiq/messe/__/js/mozaiq/GatewayRequest.js",
+		"/Library/WebServer/www/mozaiq/setup/__/css/main.css",
+		"/Library/WebServer/www/mozaiq/setup/__/js/config.js",
+		"/Library/WebServer/www/mozaiq/setup/__/js/strings.js",
+		"/Library/WebServer/www/mozaiq/install.sh",
+		"/Library/WebServer/www/mozaiq/__/js/main.js",
+		"/Library/WebServer/www/mozaiq/__/js/backend.js",
+		"/Library/WebServer/www/mozaiq/setup/__/js/slides.js",
+		"/Library/WebServer/www/mozaiq/setup/__/js/main.js",
+		"/Library/WebServer/www/mozaiq/setup/welcome/index.html",
+		"/Library/WebServer/www/mozaiq/setup/index.html",
+		"/Users/Admin/Downloads/bootstrap-3.3.6/docs/examples/dashboard/index.html",
+		"/Users/Admin/Downloads/cling-distribution-2.0.1/core/manual/cling-core-manual.xhtml",
+		"/Users/Admin/Downloads/introspect.xsd",
+		"/Library/WebServer/www/mozaiq/__/css/vvast.css",
+		"/Library/WebServer/www/mozaiq/setup/__/js/third/state-machine.min.js",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/User/Default (OSX).sublime-keymap",
+		"/Users/Admin/Library/Application Support/Sublime Text 3/Packages/Default/Default (OSX).sublime-keymap",
+		"/Library/WebServer/www/mozaiq/__/js/login.js",
+		"/Library/WebServer/www/mozaiq/dev/index.php",
+		"/Library/WebServer/www/redirect/index.php",
+		"/Library/WebServer/www/redirect/index.html",
+		"/Users/Admin/Dev/Websiten & Web Apps/Vast/__/css/main.css"
+	],
+	"find":
+	{
+		"height": 25.0
+	},
+	"find_in_files":
+	{
+		"height": 93.0,
+		"where_history":
+		[
+			"",
+			"main.js",
+			"a",
+			""
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+			"_a",
+			" \\((.*)\\)",
+			"setUserT",
+			"logout",
+			"echo",
+			"button",
+			"Login failed, server says ",
+			"lifecyclestate",
+			"respon",
+			"downloada",
+			"disabled",
+			"panel",
+			"\\.panel",
+			"DEBUG_MODE",
+			"href=\"(.*)\"",
+			"\\|",
+			"GLOBALS\\[\\\"error\\\"\\]",
+			"$GLOBALS[\"error\"]",
+			"error",
+			"print_session_info",
+			"end_session",
+			"echo",
+			"DONOT_RETRIEVE_ACCOUNTID",
+			"\":",
+			"HISTORY_S",
+			"getProfil",
+			"var_d",
+			"echo",
+			"\\+",
+			"DeviceClassObject",
+			"protocol",
+			"createHomeDevices",
+			"invoke",
+			"HomeDevice",
+			"HomeDevice\\(",
+			"HomeDevice",
+			"new HomeDevice",
+			"HomeDevice",
+			"DeviceClassObject",
+			"HomeDevice",
+			"HomeDeviceManager",
+			"token.scope",
+			"\\\\",
+			"header",
+			"moq_config.enable_sessions",
+			"moq_config.enable_session",
+			"url",
+			"get",
+			"each",
+			"welcome_",
+			"sessionStorage",
+			"KP",
+			"invite code",
+			"using",
+			"dissociateFromPremise",
+			"\"]",
+			"\\[",
+			"[",
+			"]",
+			"storage",
+			"localS",
+			"localstorage",
+			"sessionStorage",
+			"jira",
+			"sessionStorage",
+			"currentUserAccount",
+			"introspectData",
+			"localStorage",
+			"def\\(",
+			"appendAddNewRow",
+			".send\\(\\);",
+			"titles",
+			"showRequestHistory",
+			"scope",
+			"expires_in",
+			"userToken",
+			"systemToken ",
+			"systemToken",
+			"list ",
+			"list",
+			"showr",
+			"deleteAccount",
+			"deletePremise",
+			"currentUserAccountId",
+			"Access\\-Control\\-Request\\-Headers",
+			"Access-Control-Request-Headers",
+			"listAccount",
+			"displayXHRDetails",
+			"onloadingstatechange",
+			"send\\(JSON",
+			"send(JSON",
+			"console.log",
+			"defaultCallback",
+			"defaultCallbackWithReload",
+			"content",
+			"_contextObject",
+			"actions",
+			"\\{id\\:",
+			"{id:",
+			"backend",
+			"returnAddNew",
+			"switch",
+			"dom",
+			"mozaiq",
+			"showPremiseDetails",
+			"_details.premiseId",
+			"returnPremiseList",
+			"dom",
+			"mainContent.children\\[0\\]",
+			"mainContent",
+			"returnEmptyTable",
+			"a",
+			"tableConte",
+			"table",
+			"switchView",
+			"\\_switch",
+			"_switch",
+			"deleteAccount",
+			"returnUserListRow",
+			"userTokenScope",
+			"systemtoken",
+			"systemtoken ",
+			" systemtoken ",
+			"systemtoken",
+			"sysyemtoken",
+			"curUser",
+			"oauth",
+			"mbeURL"
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": true,
+		"replace_history":
+		[
+			"",
+			"href=\"#\"",
+			" | ",
+			"  | ",
+			"s1_",
+			"credits",
+			"def2(",
+			";",
+			"premiseId",
+			"content",
+			"currentUserAccountId",
+			"\\n",
+			"/n",
+			"devices",
+			"messenger",
+			"inventory",
+			"jobs",
+			"settings",
+			"\\$parameters[\"",
+			"\", \"",
+			"#inventar > div > .table > tbody",
+			"#inventory-content",
+			".table",
+			"$splitter[2]",
+			"<td>0</td>",
+			"1",
+			" 1",
+			" ",
+			"",
+			"“",
+			"″",
+			"animated rotateIn",
+			"animated AfadeIn",
+			"rotateIn",
+			"AfadeIn",
+			".A",
+			"fadeIn",
+			"fadeInn",
+			"",
+			"&ue",
+			"ue",
+			"children[1]",
+			"PC00",
+			"_e.target",
+			"h_name",
+			"bezeichnung",
+			"matrixR",
+			"_a.",
+			"a.",
+			"a",
+			"\""
+		],
+		"reverse": false,
+		"show_context": true,
+		"use_buffer2": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"selected": 0,
+			"sheets":
+			[
+				{
+					"buffer": 0,
+					"file": "/Users/Admin/Dev/Frameworks/js/core/src/class.js",
+					"semi_transient": true,
+					"settings":
+					{
+						"buffer_size": 1970,
+						"regions":
+						{
+						},
+						"selection":
+						[
+							[
+								0,
+								1112
+							]
+						],
+						"settings":
+						{
+							"BracketHighlighterBusy": false,
+							"bh_regions":
+							[
+								"bh_single_quote",
+								"bh_single_quote_center",
+								"bh_single_quote_open",
+								"bh_single_quote_close",
+								"bh_single_quote_content",
+								"bh_double_quote",
+								"bh_double_quote_center",
+								"bh_double_quote_open",
+								"bh_double_quote_close",
+								"bh_double_quote_content",
+								"bh_default",
+								"bh_default_center",
+								"bh_default_open",
+								"bh_default_close",
+								"bh_default_content",
+								"bh_curly",
+								"bh_curly_center",
+								"bh_curly_open",
+								"bh_curly_close",
+								"bh_curly_content",
+								"bh_c_define",
+								"bh_c_define_center",
+								"bh_c_define_open",
+								"bh_c_define_close",
+								"bh_c_define_content",
+								"bh_unmatched",
+								"bh_unmatched_center",
+								"bh_unmatched_open",
+								"bh_unmatched_close",
+								"bh_unmatched_content",
+								"bh_angle",
+								"bh_angle_center",
+								"bh_angle_open",
+								"bh_angle_close",
+								"bh_angle_content",
+								"bh_tag",
+								"bh_tag_center",
+								"bh_tag_open",
+								"bh_tag_close",
+								"bh_tag_content",
+								"bh_round",
+								"bh_round_center",
+								"bh_round_open",
+								"bh_round_close",
+								"bh_round_content",
+								"bh_square",
+								"bh_square_center",
+								"bh_square_open",
+								"bh_square_close",
+								"bh_square_content",
+								"bh_regex",
+								"bh_regex_center",
+								"bh_regex_open",
+								"bh_regex_close",
+								"bh_regex_content"
+							],
+							"color_scheme": "Packages/User/Color Highlighter/themes/Monokai (SL).tmTheme",
+							"incomplete_sync": null,
+							"remote_loading": false,
+							"synced": false,
+							"syntax": "Packages/JavaScript Ultimate/JavaScript.tmLanguage",
+							"tab_size": 4,
+							"translate_tabs_to_spaces": true
+						},
+						"translation.x": 0.0,
+						"translation.y": 0.0,
+						"zoom_level": 1.0
+					},
+					"stack_index": 0,
+					"type": "text"
+				}
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 25.0
+	},
+	"input":
+	{
+		"height": 31.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.exec":
+	{
+		"height": 100.0
+	},
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"output.haskell_sublime_load":
+	{
+		"height": 100.0
+	},
+	"output.sftp":
+	{
+		"height": 100.0
+	},
+	"output.unsaved_changes":
+	{
+		"height": 327.0
+	},
+	"pinned_build_system": "",
+	"project": "js.sublime-project",
+	"replace":
+	{
+		"height": 46.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"/Library/WebServer/www/obj/thread.js"
+			]
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 500.0,
+		"last_filter": "",
+		"selected_items":
+		[
+			[
+				"",
+				"/Users/Admin/Desktop/test/Test Project.sublime-project"
+			]
+		],
+		"width": 380.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 239.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}
