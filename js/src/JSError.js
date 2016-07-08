@@ -121,5 +121,13 @@ var JSError = Class(function JSError(_super) {
 
         throw self;
     };
+
+    this.toString = function() {
+
+        var description = self.localizedDescription || self.description || "";
+            description = description ? ": " + description : "";
+
+        return self.domain + "." + self.code + description;
+    };
 });
 
