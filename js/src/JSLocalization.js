@@ -28,6 +28,8 @@ var JSLocalization = Class(function JSLocalization(_super) {
 
     var locale, strings;
 
+    var prepender = "";
+
     // INIT
     this.init = function(aLocale) {
         self.locale = aLocale;
@@ -57,34 +59,26 @@ var JSLocalization = Class(function JSLocalization(_super) {
     });
 
     // PUBLIC
-    this.localizeString = function(toBeLocalizedString, path) {
+    this.localizeString = function(toBeLocalizedString, replaceValues) {
 
-        if (strings[toBeLocalizedString]) {
-            return strings[toBeLocalizedString];
-        }
-        else {
+        if (!strings[toBeLocalizedString]) {
             return "";
         }
 
-        var split = toBeLocalizedString.split("."), 
-            string = strings;
+        var localizedString = strings[toBeLocalizedString];
 
-        if (path) {
-            var pathSplit = path.split(".")
-            split.push.apply(split, pathSplit);
-            log(split);
+        for (var key in replaceValues) {
+            var replaceWith = exists(replaceValues[key]) ? replaceValues[key] : "";
+            localizedString = localizedString.replace(new RegExp("{{" + key + "}}", "g"), replaceWith);
         }
 
-        split.forEach(function(splitFragment) {
+        localizedString = localizedString.replace(/{{.*}}/g, "");
 
-            string = string[splitFragment] || splitFragment;
-        });
-
-        return string;
+        return prepender + localizedString;
     };
 
-    this.toLocaleString = function(path) {
+    this.toLocaleString = function(replaceValues) {
 
-        return self.localizeString(this, path);
+        return self.localizeString(this, replaceValues);
     };
 });

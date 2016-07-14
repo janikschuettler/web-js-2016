@@ -31,9 +31,9 @@ var JSString = Class(function JSString(_super) {
     };
 });
 
-JSString.localizedString = function(fromKey) {
+JSString.localizedString = function(fromKey, replaceValues) {
 
-    return (fromKey) ? fromKey.toLocaleString() : "";
+    return (fromKey) ? fromKey.toLocaleString(replaceValues) : "";
 };
 
 JSString.toLocalizedString = JSString.toLocaleString = JSString.localizedString;
