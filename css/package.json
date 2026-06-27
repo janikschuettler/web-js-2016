@@ -4,7 +4,7 @@
   "private": true,
   "description": "Stylesheets for the js framework",
   "scripts": {
-    "build": "sass src/js.scss:dist/js.css src/jsui.scss:dist/JSUI.css --no-source-map"
+    "build": "sass src/js.scss:dist/js.css src/jsui.scss:dist/JSUI.css --no-source-map --style=compressed"
   },
   "devDependencies": {
     "sass": "^1.77.0"

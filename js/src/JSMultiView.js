@@ -219,7 +219,7 @@ var JSMultiViewController = Class(JSViewController, function JSMultiViewControll
 
         if (!registeredViewControllers[viewController.name]) {
 
-            console.warn("warning here with " + viewController.name);
+            console.warn("Cannot activate unregistered view controller: " + viewController.name);
             return false;
         }
 

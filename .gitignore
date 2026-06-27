@@ -3,3 +3,5 @@ node_modules/
 .DS_Store
 config.codekit
 testfile_def.txt
+*.deleted
+*.deleted.x
