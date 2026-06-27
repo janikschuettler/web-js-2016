@@ -19,6 +19,13 @@ function loadSrc(...files) {
 }
 
 global.window = global;
-loadSrc("core.utility.js", "core.class.js", "JSObject.js", "JSEvent.js", "JSString.js");
+loadSrc(
+  "core.utility.js",
+  "core.class.js",
+  "JSObject.js",
+  "JSEvent.js",
+  "JSString.js",
+  "JSFunction.js"
+);
 
 module.exports = { loadSrc };
