@@ -80,18 +80,9 @@ particular got silently shadowed once browsers shipped a native `.remove()`
 shortly after. `Class()` itself relies on a magic number to detect
 superclass calls instead of something more explicit, and mutates a live
 object for the prototype chain rather than using `Object.create()`.
+There's also the kind of mess that comes from moving fast, like typos and 
+empty stubs.
 
-There's also the kind of mess that comes from moving fast without a
-linter: typos baked into method and class names (`isDescructed`,
-`JSCompatability`, `initWithSoryboardArguments`), a couple of empty stub
-classes that never got built out (`JSConfiguration`, `JSCache`,
-`JSCompatability`), an unfinished Web Workers integration, a dead
-unreachable `return` in one getter, leftover `log()` debug calls scattered
-through `JSTabView`, and a `JSMenuView` that reaches for a global `ui`
-variable instead of staying encapsulated like the rest of the framework.
-`JSString.localizedString` is flat-out broken — it calls `.toLocaleString()`
-on the string itself instead of doing a real lookup, so localization
-silently does nothing.
 
 ## Structure
 
@@ -110,7 +101,7 @@ php/           PHP-side view rendering
   views/       PHP templates ("storyboards") parsed into JS view trees
 ```
 
-## Building it, if you want to poke around
+## Building it
 
 This isn't meant to be installed as a dependency anywhere — it's here to
 read, not to run in production. But if you want to build it locally to see
@@ -135,16 +126,6 @@ necessary if you change something in `src/`.
 Run `npm test` to run the test suite (no extra dependencies, just Node's
 built-in test runner).
 
-## Provenance
-
-This repository was extracted from the `__/frameworks/js` directory of a
-larger internal `partnerUI` project repository, preserving the original
-commit history for just the framework code (file paths have been rewritten
-so the framework sits at the repository root, and the history has been
-trimmed to only the commits relevant to the framework itself). Everything
-outside the framework (the `partnerUI` application, its API config, and its
-corporate copyright headers) has intentionally been left out of this
-extraction.
 
 ## License
 
