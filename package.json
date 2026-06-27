@@ -5,6 +5,7 @@
   "description": "Build orchestration for the js framework (js/ + css/)",
   "scripts": {
     "build": "npm run build --prefix js && npm run build --prefix css",
+    "test": "npm test --prefix js",
     "postinstall": "npm install --prefix js && npm install --prefix css"
   }
 }
