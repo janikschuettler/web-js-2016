@@ -1,0 +1,10 @@
+{
+  "name": "js-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Build orchestration for the js framework (js/ + css/)",
+  "scripts": {
+    "build": "npm run build --prefix js && npm run build --prefix css",
+    "postinstall": "npm install --prefix js && npm install --prefix css"
+  }
+}

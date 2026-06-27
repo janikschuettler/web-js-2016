@@ -1,0 +1,16 @@
+{
+  "name": "@janiks/js",
+  "version": "1.0.0",
+  "description": "A 2016 UIKit-style JavaScript UI framework",
+  "license": "MIT",
+  "files": [
+    "src",
+    "dist"
+  ],
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "terser": "^5.31.0"
+  }
+}

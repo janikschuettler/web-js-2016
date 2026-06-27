@@ -25,6 +25,38 @@ Apple's UIKit/Storyboard conventions, reimplemented for the browser:
 - A small PHP-side mirror (`php/src/JS*.php`) that renders the matching HTML
   scaffolding for each view type
 
+## Structure
+
+```
+js/            JS library
+  src/         source files, concatenated in dependency order by build.js
+  src/_legacy/ unfinished/abandoned files that were excluded from the
+               original build too (kept for reference, not built)
+  dist/        built output: js.min.js (+ sourcemap), main.js, main.thread.js
+css/           stylesheets
+  src/         Sass partials
+  dist/        compiled CSS: js.css, JSUI.css
+php/           PHP-side view rendering
+  src/         JS*.php classes mirroring the JS view types
+  views/       PHP templates ("storyboards") parsed into JS view trees
+```
+
+Originally the JS and CSS were built with CodeKit (a paid macOS app) via
+`@codekit-prepend` comments in `js/include.js`. That dependency has been
+replaced with plain `npm` scripts so the project can be built on any
+machine:
+
+```
+npm install
+npm run build
+```
+
+This runs `js/build.js` (concatenates the files in `js/src` in the same
+order CodeKit used, then minifies with terser) and the Sass build for
+`css/`, writing output to `js/dist` and `css/dist`. The committed `dist/`
+files are already built and up to date — running the build is only
+necessary if you change something in `src/`.
+
 ## Provenance
 
 This repository was extracted from the `__/frameworks/js` directory of a
